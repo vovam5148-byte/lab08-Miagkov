@@ -98,6 +98,55 @@ do
 
 Console.WriteLine($"Всего добавлено записей: {count3}");
 
+// А
+
+int n = 7;
+int i = 1;
+
+while (i <= 10)
+{
+    Console.WriteLine($"{n} x {i} = {n * i}");
+    i++;
+}
+
+// Б
+
+int count4 = 0;
+
+Console.WriteLine("Введите имена учеников.");
+Console.WriteLine("Для завершения введите «конец».");
+
+string name = Console.ReadLine()!;
+
+while (name.ToLower() != "конец")
+{
+    count++;
+
+    name = Console.ReadLine()!;
+}
+
+Console.WriteLine($"Количество учеников: {count4}");
+
+
+Console.WriteLine("Введите свою фамилию");
+string surname = Console.ReadLine()!.Trim();
+
+if (string.IsNullOrEmpty(surname)) {
+    Console.WriteLine("Фамилия не введена. Завершение работы.");
+    return;
+}
+
+Random rnd = new(surname.GetHashCode() + DateTime.Now.DayOfYear);
+var assigned = Enumerable.Range(1, 10)
+    .OrderBy(_ => rnd.Next())
+    .Take(2)
+    .OrderBy(x => x)
+    .ToList();
+
+Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
+
+
+
 
 
 
