@@ -145,6 +145,38 @@ var assigned = Enumerable.Range(1, 10)
 
 Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
 
+// 3 
+
+int up = 10;
+int re = 1;
+
+while (re <= up)
+{
+    Console.WriteLine($"{re} → {re * re}");
+    re++;
+}
+
+// 10 
+
+int count6 = 0;
+
+Console.WriteLine("Введите оценки.");
+Console.WriteLine("Для завершения введите -1.");
+
+int grade6 = int.Parse(Console.ReadLine()!);
+
+while (grade6 != -1)
+{
+    if (grade6 == 5)
+    {
+        count++;
+    }
+
+    grade6 = int.Parse(Console.ReadLine()!);
+}
+
+Console.WriteLine($"Количество отличных оценок: {count6}");
+
 
 
 
