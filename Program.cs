@@ -158,24 +158,25 @@ while (re <= up)
 
 // 10 
 
-int count6 = 0;
 
-Console.WriteLine("Введите оценки.");
-Console.WriteLine("Для завершения введите -1.");
+int count5 = 0;
 
-int grade6 = int.Parse(Console.ReadLine()!);
+Console.WriteLine("Введите оценки. Для завершения введите -1:");
 
-while (grade6 != -1)
+int grade5 = int.Parse(Console.ReadLine()!);
+
+while (grade5 != -1)
 {
-    if (grade6 == 5)
+    if (grade5 == 5)
     {
         count++;
     }
 
-    grade6 = int.Parse(Console.ReadLine()!);
+    grade5 = int.Parse(Console.ReadLine()!);
 }
 
-Console.WriteLine($"Количество отличных оценок: {count6}");
+Console.WriteLine($"Количество отличных оценок: {count5}");
+
 
 
 
