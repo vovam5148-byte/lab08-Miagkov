@@ -82,4 +82,22 @@ while (true)
 }
 
 
+string answer;
+int count3 = 0;
+
+do
+{
+    Console.Write("Добавить запись? (да/нет): ");
+    answer = Console.ReadLine()!.ToLower();
+
+    count++;
+
+    Console.WriteLine("Запись добавлена");
+
+} while (answer == "да");
+
+Console.WriteLine($"Всего добавлено записей: {count3}");
+
+
+
 
